@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Labhansh Chauhan
 
-<!--
-**Labhansh-08/Labhansh-08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering student at **Delhi Technological University (DTU)**.
 
-Here are some ideas to get you started:
+I'm interested in **VLSI, Digital Design, Semiconductor Technology, and Embedded Systems**. I'm currently building my foundations in hardware design and programming.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+- VLSI & Digital Design
+- Semiconductor Technology
+- Embedded Systems & Microcontrollers
+- Hardware Description Languages
+
+### Find Me Online
+
+- **Website:** [labhansh.me](https://labhansh.me)
+- **LinkedIn:** [Labhansh Chauhan](https://www.linkedin.com/in/labhansh-chauhan-a3312b1b7/)
+- **Email:** [labhansh1708@gmail.com](mailto:labhansh1708@gmail.com)
