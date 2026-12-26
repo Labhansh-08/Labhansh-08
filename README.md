@@ -13,5 +13,5 @@ I'm interested in **VLSI, Digital Design, Semiconductor Technology, and Embedded
 ### Find Me Online
 
 - **Website:** [labhansh.me](https://labhansh.me)
-- **LinkedIn:** [Labhansh Chauhan](https://www.linkedin.com/in/labhansh-chauhan-a3312b1b7/)
+- **LinkedIn:** [Labhansh Chauhan](https://www.linkedin.com/in/labhansh-chauhan)
 - **Email:** [labhansh1708@gmail.com](mailto:labhansh1708@gmail.com)
